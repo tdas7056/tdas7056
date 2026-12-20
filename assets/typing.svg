@@ -1,0 +1,65 @@
+<svg width="720" height="44" viewBox="0 0 720 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated developer intro">
+  <style>
+    .line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 15.5px;
+      fill: #c9d1d9;
+    }
+    .prompt {
+      fill: #7ee787;
+      font-weight: 600;
+    }
+    .cursor {
+      fill: #58a6ff;
+      animation: blink 1s steps(1) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="type1">
+      <rect x="34" y="0" width="0" height="44">
+        <animate id="t1in" attributeName="width" from="0" to="420" dur="1.8s" begin="0s;t3out.end+0.2s" fill="freeze"/>
+        <animate id="t1out" attributeName="width" from="420" to="0" dur="0.7s" begin="t1in.end+2.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type2">
+      <rect x="34" y="0" width="0" height="44">
+        <animate id="t2in" attributeName="width" from="0" to="480" dur="1.9s" begin="t1out.end+0.2s" fill="freeze"/>
+        <animate id="t2out" attributeName="width" from="480" to="0" dur="0.7s" begin="t2in.end+2.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="type3">
+      <rect x="34" y="0" width="0" height="44">
+        <animate id="t3in" attributeName="width" from="0" to="460" dur="1.8s" begin="t2out.end+0.2s" fill="freeze"/>
+        <animate id="t3out" attributeName="width" from="460" to="0" dur="0.7s" begin="t3in.end+2.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="719" height="43" rx="10" fill="#0d1117" stroke="#21262d"/>
+
+  <text x="16" y="27" class="line prompt">&gt;</text>
+
+  <g clip-path="url(#type1)">
+    <text x="34" y="27" class="line">Turning curiosity into clean, working code.</text>
+  </g>
+  <g clip-path="url(#type2)">
+    <text x="34" y="27" class="line">Exploring physics, web apps &amp; visual experiments.</text>
+  </g>
+  <g clip-path="url(#type3)">
+    <text x="34" y="27" class="line">Always learning. Always shipping something new.</text>
+  </g>
+
+  <rect x="36" y="13" width="2" height="18" rx="1" class="cursor">
+    <animate attributeName="x" from="36" to="454" dur="1.8s" begin="t1in.begin" fill="freeze"/>
+    <animate attributeName="x" from="454" to="36" dur="0.7s" begin="t1out.begin" fill="freeze"/>
+    <animate attributeName="x" from="36" to="514" dur="1.9s" begin="t2in.begin" fill="freeze"/>
+    <animate attributeName="x" from="514" to="36" dur="0.7s" begin="t2out.begin" fill="freeze"/>
+    <animate attributeName="x" from="36" to="494" dur="1.8s" begin="t3in.begin" fill="freeze"/>
+    <animate attributeName="x" from="494" to="36" dur="0.7s" begin="t3out.begin" fill="freeze"/>
+  </rect>
+</svg>

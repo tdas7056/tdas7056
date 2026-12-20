@@ -1,0 +1,101 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tanmay Das — Developer Profile Banner">
+  <defs>
+    <!-- Deep GitHub dark base -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f14"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#11161f"/>
+    </linearGradient>
+
+    <!-- Subtle ambient glows -->
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(25) scale(480 280)">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1050 280) rotate(-155) scale(420 260)">
+      <stop offset="0%" stop-color="#7ee787" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#7ee787" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle accent bar gradient -->
+    <linearGradient id="accentLine" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#7ee787"/>
+    </linearGradient>
+
+    <!-- Soft grid pattern -->
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+
+    <!-- Fade mask for grid -->
+    <radialGradient id="gridMaskGrad" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="320" fill="url(#gridMaskGrad)"/>
+    </mask>
+
+    <!-- Rounded card clip -->
+    <clipPath id="clip">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Background layers -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect width="1200" height="320" fill="url(#glowRight)"/>
+
+    <!-- Minimal geometric corner detail on right -->
+    <g opacity="0.22">
+      <circle cx="1010" cy="160" r="118" stroke="#58a6ff" stroke-width="0.8"/>
+      <circle cx="1010" cy="160" r="82" stroke="#8b949e" stroke-width="0.7" stroke-dasharray="4 6"/>
+      <circle cx="1010" cy="160" r="46" stroke="#7ee787" stroke-width="0.8"/>
+      <circle cx="1010" cy="160" r="3.5" fill="#7ee787"/>
+      <line x1="860" y1="160" x2="1160" y2="160" stroke="#30363d" stroke-width="0.7"/>
+      <line x1="1010" y1="20" x2="1010" y2="300" stroke="#30363d" stroke-width="0.7"/>
+    </g>
+
+    <!-- Subtle top window dots -->
+    <g transform="translate(64 48)" opacity="0.7">
+      <circle cx="0" cy="0" r="4.5" fill="#30363d"/>
+      <circle cx="18" cy="0" r="4.5" fill="#30363d"/>
+      <circle cx="36" cy="0" r="4.5" fill="#30363d"/>
+    </g>
+
+    <!-- Status pill -->
+    <g transform="translate(64 84)">
+      <rect x="0" y="0" width="156" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle cx="16" cy="13" r="3.5" fill="#7ee787">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="17" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">BUILDING THINGS</text>
+    </g>
+
+    <!-- Main name -->
+    <text x="64" y="178" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.6">
+      Tanmay Das
+    </text>
+
+    <!-- Accent underline -->
+    <rect x="64" y="198" width="96" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+    <!-- Subtitle -->
+    <text x="64" y="236" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" letter-spacing="0.2">
+      Developer  ·  Creative Coding  ·  Curious Builder
+    </text>
+
+    <!-- Subtle bottom hairline tag -->
+    <text x="64" y="274" fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      ~/tdas7056/README.md
+    </text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" stroke="#30363d" stroke-width="1.5"/>
+</svg>
